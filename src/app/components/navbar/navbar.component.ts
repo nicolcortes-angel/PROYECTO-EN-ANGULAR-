@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { LoginService } from '../../services/login.service';
 
 @Component({
   selector: 'app-navbar',
@@ -9,4 +10,7 @@ import { RouterLink } from '@angular/router';
 })
 export class NavbarComponent {
 
+  private _loginService = inject(LoginService);
+  isVisible: boolean = this._loginService.isAdmin();
+  
 }

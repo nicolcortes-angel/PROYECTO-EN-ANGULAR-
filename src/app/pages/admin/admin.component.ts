@@ -16,7 +16,7 @@ export class AdminComponent {
   private _loginService = inject(LoginService);
 
   logout() {
-    this._loginService.logout();
+    
   }
 
 }
